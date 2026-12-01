@@ -1,6 +1,5 @@
 {
   "rewrites": [
-    { "source": "/api/anthropic/(.*)", "destination": "/api/messages" },
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    { "source": "/api/anthropic/(.*)", "destination": "/api/messages" }
   ]
 }
